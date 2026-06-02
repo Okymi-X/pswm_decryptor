@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+# Local target vaults and cracking material should not be published.
+crypted_pswm
+creds.txt
+*.pswm
+*.vault
+wordlists/
+rockyou.txt
